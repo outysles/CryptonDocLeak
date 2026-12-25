@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Arayüzsüz ve dış paketsiz; testler Linux'ta da koşar. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Crypton.DocLeak.Core</RootNamespace>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Ağ kullanan ad alanı kod içine kendiliğinden gelmesin. -->
+    <Using Remove="System.Net.Http" />
+    <InternalsVisibleTo Include="Crypton.DocLeak.Tests" />
+  </ItemGroup>
+
+</Project>

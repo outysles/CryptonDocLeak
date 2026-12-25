@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Crypton.DocLeak.Core/Crypton.DocLeak.Core.csproj" />
+    <Project Path="src/CryptonDocLeak/CryptonDocLeak.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Crypton.DocLeak.Tests/Crypton.DocLeak.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>CryptonDocLeak</AssemblyName>
+    <RootNamespace>Crypton.DocLeak.App</RootNamespace>
+    <ApplicationIcon>..\..\assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Product>Crypton DocLeak</Product>
+    <NeutralLanguage>tr-TR</NeutralLanguage>
+    <SatelliteResourceLanguages>tr;en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <!-- Ortam değişkeniyle (DOTNET_STARTUP_HOOKS) araya kod sokulmasın. -->
+    <StartupHookSupport>false</StartupHookSupport>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Crypton.DocLeak.Core\Crypton.DocLeak.Core.csproj" />
+    <Using Remove="System.Net.Http" />
+    <Using Include="Crypton.DocLeak.Core" />
+    <Using Include="System.IO" />
+    <Resource Include="..\..\assets\app.ico" Link="Assets\app.ico" />
+    <Resource Include="..\..\assets\logo.png" Link="Assets\logo.png" />
+  </ItemGroup>
+
+</Project>

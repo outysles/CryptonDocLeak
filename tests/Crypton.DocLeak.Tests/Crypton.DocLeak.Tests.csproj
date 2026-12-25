@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Çekirdek testleri her yerde koşar. Ekran modeli testleri WPF istediği için yalnızca Windows'ta derlenir ve koşar. -->
+    <WpfTests Condition="'$(WpfTests)' == '' and '$(OS)' == 'Windows_NT'">true</WpfTests>
+    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework Condition="'$(WpfTests)' == 'true'">net10.0-windows</TargetFramework>
+    <UseWPF Condition="'$(WpfTests)' == 'true'">true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+    <Using Include="System.IO" />
+    <Using Include="System.Text" />
+    <Using Include="Xunit" />
+    <Using Include="Crypton.DocLeak.Core" />
+    <ProjectReference Include="..\..\src\Crypton.DocLeak.Core\Crypton.DocLeak.Core.csproj" />
+    <ProjectReference Include="..\..\src\CryptonDocLeak\CryptonDocLeak.csproj" Condition="'$(WpfTests)' == 'true'" />
+    <Compile Remove="ViewModelTests.cs" Condition="'$(WpfTests)' != 'true'" />
+  </ItemGroup>
+
+</Project>

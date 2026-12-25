@@ -1,0 +1,5 @@
+{
+  "ad": "CryptonDocLeak",
+  "surum": "1.0.0",
+  "notlar": "- Seçtiğiniz klasördeki Word, Excel, PowerPoint, PDF ve JPEG dosyalarında kalan ad, klasör yolu, sunucu adı, konum ve silinmiş görünen metin izlerini gösterir.\n- Her izin saldırganın işine nasıl yarayacağını ve nasıl temizleneceğini yazar; okuyamadığı dosyayı temiz saymaz, raporda adlar hep gizlidir.\n- Salt okunur: dosyaları değiştirmez, internete çıkmaz. Örnek veriyle denemek için: CryptonDocLeak.exe --demo"
+}
